@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>BUYYAN SHIVARAJ – Govt Licensed Land Surveyor, Saloora</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#0d2340;
+  --navy2:#163557;
+  --gold:#c8922a;
+  --gold2:#e8b04a;
+  --cream:#f9f5ee;
+  --cream2:#f1ead8;
+  --text:#1a1a2e;
+  --muted:#5a6070;
+  --border:#d6c9a8;
+  --white:#ffffff;
+  --success:#1a7a4a;
+  --card-shadow:0 2px 16px rgba(13,35,64,0.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;}
+
+/* NAV */
+nav{background:var(--navy);position:sticky;top:0;z-index:100;padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;box-shadow:0 2px 20px rgba(0,0,0,0.3);}
+.logo{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.2rem;letter-spacing:0.02em;}
+.logo span{color:#fff;font-size:0.78rem;display:block;font-family:'DM Sans',sans-serif;font-weight:300;letter-spacing:0.08em;margin-top:1px;}
+.nav-links{display:flex;gap:28px;}
+.nav-links a{color:rgba(255,255,255,0.78);text-decoration:none;font-size:0.82rem;font-weight:500;letter-spacing:0.05em;transition:color 0.2s;}
+.nav-links a:hover{color:var(--gold2);}
+.badge-govt{background:var(--gold);color:var(--navy);font-size:0.7rem;font-weight:600;padding:3px 10px;border-radius:20px;letter-spacing:0.06em;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 60%,#1e4a6e 100%);color:#fff;padding:80px 5% 60px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;right:-60px;top:-60px;width:380px;height:380px;border:1.5px solid rgba(200,146,42,0.18);border-radius:50%;}
+.hero::after{content:'';position:absolute;right:20px;top:20px;width:240px;height:240px;border:1px solid rgba(200,146,42,0.1);border-radius:50%;}
+.hero-inner{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;}
+.hero-avatar{width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold2));display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:3.2rem;color:var(--navy);font-weight:700;border:4px solid rgba(255,255,255,0.15);margin-bottom:20px;}
+.hero-name{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;line-height:1.2;margin-bottom:6px;}
+.hero-title{color:var(--gold2);font-size:0.9rem;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:18px;}
+.hero-lic{background:rgba(200,146,42,0.15);border:1px solid rgba(200,146,42,0.35);border-radius:8px;padding:10px 16px;display:inline-flex;align-items:center;gap:10px;font-size:0.82rem;margin-bottom:20px;}
+.hero-lic .lic-icon{font-size:1.1rem;}
+.hero-contact{display:flex;flex-direction:column;gap:8px;font-size:0.85rem;color:rgba(255,255,255,0.82);}
+.hero-contact span{display:flex;align-items:center;gap:8px;}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.stat-box{background:rgba(255,255,255,0.07);border:1px solid rgba(200,146,42,0.2);border-radius:12px;padding:20px;text-align:center;}
+.stat-num{font-family:'Playfair Display',serif;font-size:2rem;color:var(--gold2);font-weight:700;}
+.stat-lbl{font-size:0.75rem;color:rgba(255,255,255,0.65);text-transform:uppercase;letter-spacing:0.08em;margin-top:4px;}
+
+/* SECTIONS */
+.section{padding:64px 5%;max-width:1100px;margin:0 auto;}
+.section-title{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--navy);margin-bottom:6px;}
+.section-line{width:48px;height:3px;background:var(--gold);border-radius:2px;margin-bottom:32px;}
+.section-subtitle{font-size:0.85rem;color:var(--muted);margin-bottom:28px;font-weight:400;}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+.service-card{background:var(--white);border-radius:14px;border:1px solid var(--border);padding:26px 22px;transition:all 0.25s;cursor:default;}
+.service-card:hover{border-color:var(--gold);box-shadow:var(--card-shadow);}
+.svc-icon{width:44px;height:44px;background:rgba(200,146,42,0.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:14px;}
+.svc-name{font-weight:600;font-size:0.95rem;margin-bottom:6px;color:var(--navy);}
+.svc-desc{font-size:0.8rem;color:var(--muted);line-height:1.6;}
+.svc-tag{display:inline-block;background:rgba(200,146,42,0.12);color:var(--gold);font-size:0.68rem;font-weight:600;padding:2px 8px;border-radius:20px;margin-top:10px;letter-spacing:0.05em;}
+
+/* TOOLS */
+.tools-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;}
+.tool-item{background:var(--white);border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:flex;align-items:center;gap:10px;font-size:0.82rem;font-weight:500;color:var(--navy);}
+.tool-item .t-dot{width:8px;height:8px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+
+/* UPLOAD AREA */
+.upload-area{background:var(--white);border:2px dashed var(--border);border-radius:16px;padding:36px;text-align:center;cursor:pointer;transition:all 0.25s;margin-bottom:24px;}
+.upload-area:hover,.upload-area.drag-over{border-color:var(--gold);background:rgba(200,146,42,0.04);}
+.upload-icon{font-size:2.2rem;margin-bottom:10px;}
+.upload-text{font-size:0.88rem;color:var(--muted);}
+.upload-btn{background:var(--navy);color:#fff;border:none;padding:10px 24px;border-radius:8px;font-size:0.84rem;font-weight:500;cursor:pointer;margin-top:14px;transition:background 0.2s;}
+.upload-btn:hover{background:var(--navy2);}
+#fileInput{display:none;}
+
+/* FILTER BAR */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px;align-items:center;}
+.filter-btn{background:var(--white);border:1px solid var(--border);padding:7px 16px;border-radius:20px;font-size:0.8rem;cursor:pointer;transition:all 0.2s;font-weight:500;}
+.filter-btn.active,.filter-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy);}
+.search-box{margin-left:auto;display:flex;gap:8px;}
+.search-box input{border:1px solid var(--border);border-radius:8px;padding:7px 14px;font-size:0.82rem;width:200px;outline:none;transition:border 0.2s;}
+.search-box input:focus{border-color:var(--gold);}
+
+/* WORK GRID */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;}
+.work-card{background:var(--white);border-radius:14px;border:1px solid var(--border);overflow:hidden;transition:all 0.25s;}
+.work-card:hover{box-shadow:var(--card-shadow);border-color:var(--gold);}
+.work-thumb{height:160px;background:linear-gradient(135deg,var(--cream2),var(--cream));display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.work-thumb img{width:100%;height:100%;object-fit:cover;}
+.work-thumb .no-img{font-size:2.5rem;opacity:0.4;}
+.work-type-badge{position:absolute;top:10px;left:10px;background:var(--navy);color:var(--gold2);font-size:0.68rem;font-weight:600;padding:3px 9px;border-radius:20px;letter-spacing:0.04em;}
+.work-pdf-badge{position:absolute;top:10px;right:10px;background:rgba(200,146,42,0.9);color:var(--white);font-size:0.65rem;font-weight:700;padding:3px 8px;border-radius:6px;}
+.work-body{padding:16px;}
+.work-title{font-weight:600;font-size:0.9rem;margin-bottom:5px;color:var(--navy);}
+.work-meta{font-size:0.75rem;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;}
+.work-meta span{display:flex;align-items:center;gap:4px;}
+.work-desc{font-size:0.78rem;color:var(--muted);margin-top:8px;line-height:1.5;}
+.work-actions{display:flex;gap:8px;margin-top:12px;}
+.btn-sm{padding:5px 12px;border-radius:6px;font-size:0.75rem;font-weight:500;cursor:pointer;border:1px solid;transition:all 0.2s;}
+.btn-view{background:transparent;border-color:var(--navy);color:var(--navy);}
+.btn-view:hover{background:var(--navy);color:#fff;}
+.btn-del{background:transparent;border-color:#e8524a;color:#e8524a;}
+.btn-del:hover{background:#e8524a;color:#fff;}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(10,20,40,0.7);z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity 0.25s;}
+.modal-overlay.active{opacity:1;pointer-events:all;}
+.modal{background:var(--white);border-radius:16px;width:100%;max-width:580px;max-height:90vh;overflow-y:auto;padding:32px;}
+.modal-title{font-family:'Playfair Display',serif;font-size:1.3rem;color:var(--navy);margin-bottom:20px;}
+.form-group{margin-bottom:16px;}
+.form-group label{display:block;font-size:0.8rem;font-weight:600;color:var(--navy);margin-bottom:6px;}
+.form-group input,.form-group select,.form-group textarea{width:100%;border:1px solid var(--border);border-radius:8px;padding:9px 13px;font-size:0.84rem;outline:none;font-family:'DM Sans',sans-serif;transition:border 0.2s;background:var(--white);}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);}
+.form-group textarea{resize:vertical;min-height:80px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.btn-primary{background:var(--navy);color:#fff;border:none;padding:11px 28px;border-radius:8px;font-size:0.86rem;font-weight:600;cursor:pointer;transition:background 0.2s;width:100%;margin-top:6px;}
+.btn-primary:hover{background:var(--navy2);}
+.btn-cancel{background:transparent;color:var(--muted);border:1px solid var(--border);padding:11px 24px;border-radius:8px;font-size:0.84rem;cursor:pointer;margin-right:10px;transition:all 0.2s;}
+.btn-cancel:hover{background:var(--cream2);}
+
+/* REVIEWS */
+.reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;}
+.review-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:22px;}
+.review-stars{color:var(--gold);font-size:1rem;margin-bottom:8px;}
+.review-text{font-size:0.83rem;color:var(--muted);line-height:1.65;margin-bottom:14px;font-style:italic;}
+.review-author{display:flex;align-items:center;gap:10px;}
+.rev-avatar{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:0.8rem;}
+.rev-name{font-weight:600;font-size:0.85rem;color:var(--navy);}
+.rev-work{font-size:0.73rem;color:var(--muted);}
+.add-review-btn{background:var(--navy);color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:0.84rem;font-weight:500;cursor:pointer;margin-bottom:24px;transition:background 0.2s;}
+.add-review-btn:hover{background:var(--navy2);}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,0.7);text-align:center;padding:28px 5%;font-size:0.8rem;margin-top:60px;}
+footer strong{color:var(--gold2);}
+
+/* EMPTY STATE */
+.empty-state{text-align:center;padding:60px 20px;color:var(--muted);}
+.empty-state .es-icon{font-size:3rem;opacity:0.35;margin-bottom:12px;}
+.empty-state p{font-size:0.88rem;}
+
+/* NOTIFICATION */
+.notif{position:fixed;bottom:24px;right:24px;background:var(--navy);color:#fff;padding:12px 20px;border-radius:10px;font-size:0.84rem;z-index:300;opacity:0;transform:translateY(10px);transition:all 0.3s;border-left:3px solid var(--gold);}
+.notif.show{opacity:1;transform:translateY(0);}
+
+/* LIGHTBOX */
+.lightbox{position:fixed;inset:0;background:rgba(5,10,20,0.92);z-index:300;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;pointer-events:none;transition:opacity 0.25s;}
+.lightbox.active{opacity:1;pointer-events:all;}
+.lightbox img{max-width:100%;max-height:90vh;border-radius:8px;}
+.lightbox-close{position:absolute;top:20px;right:24px;color:#fff;font-size:1.6rem;cursor:pointer;background:rgba(255,255,255,0.1);border:none;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.lightbox-caption{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);color:#fff;font-size:0.85rem;background:rgba(0,0,0,0.5);padding:8px 16px;border-radius:8px;text-align:center;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero-inner{grid-template-columns:1fr;}
+  .nav-links{display:none;}
+  .form-row{grid-template-columns:1fr;}
+  .hero-name{font-size:1.6rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="logo">Buyyan Shivaraj <span>Govt Licensed Land Surveyor · Saloora, Telangana</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#tools">Tools</a>
+    <a href="#work">My Work</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <span class="badge-govt">Govt. Licensed</span>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-avatar">BS</div>
+      <div class="hero-name">Buyyan Shivaraj</div>
+      <div class="hero-title">Government Licensed Land Surveyor</div>
+      <div class="hero-lic">
+        <span class="lic-icon">🏛️</span>
+        <div>
+          <div style="font-weight:600;color:var(--gold2);">License No: NZB-062|2025</div>
+          <div style="color:rgba(255,255,255,0.65);font-size:0.75rem;">Survey Dept. Govt. of Telangana</div>
+        </div>
+      </div>
+      <div class="hero-contact">
+        <span>📍 Saloora, Telangana</span>
+        <span>📞 8074843222</span>
+        <span>📧 buyyanshivaraj3@gmail.com</span>
+        <span>🕐 Mon–Sat : 8:00 AM – 7:00 PM</span>
+      </div>
+    </div>
+    <div class="hero-stats" id="heroStats">
+      <div class="stat-box">
+        <div class="stat-num" id="statProjects">0</div>
+        <div class="stat-lbl">Projects Completed</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">1+</div>
+        <div class="stat-lbl">Years Experience</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="statReviews">0</div>
+        <div class="stat-lbl">Client Reviews</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="statRating">—</div>
+        <div class="stat-lbl">Avg. Rating</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<div style="background:var(--navy2);color:#fff;padding:28px 5%;text-align:center;">
+  <p style="max-width:760px;margin:0 auto;font-size:0.9rem;line-height:1.75;color:rgba(255,255,255,0.82);">
+    A <strong style="color:var(--gold2);">Government Licensed Land Surveyor</strong> in Telangana, providing precise, court-admissible survey reports for open plot mapping, land registration, construction layout, sub-division, and boundary dispute resolution. Every survey is conducted using the latest Total Station and GPS equipment, and all reports comply with the <strong style="color:var(--gold2);">Survey &amp; Land Records Department, Govt. of Telangana</strong> standards.
+  </p>
+</div>
+
+<!-- SERVICES -->
+<div id="services" style="background:var(--cream);">
+<div class="section">
+  <div class="section-title">Services Offered</div>
+  <div class="section-line"></div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="svc-icon">🗺️</div>
+      <div class="svc-name">Open Plot Mapping</div>
+      <div class="svc-desc">Accurate boundary demarcation and mapping of open plots for registration with sub-registrar offices. Includes sketch, measurement report, and field notes.</div>
+      <span class="svc-tag">REGISTRATION READY</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">🏗️</div>
+      <div class="svc-name">Construction Survey Layout</div>
+      <div class="svc-desc">Pre-construction layout marking with precise coordinates for building footprint, columns, walls, and setback compliance per HMDA/GHMC norms.</div>
+      <span class="svc-tag">HMDA COMPLIANT</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">⚖️</div>
+      <div class="svc-name">Enjoyment Survey</div>
+      <div class="svc-desc">On-ground possession verification and enjoyment boundary survey. Used for court cases, disputes, and determining actual occupied area vs legal extent.</div>
+      <span class="svc-tag">COURT ADMISSIBLE</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">✂️</div>
+      <div class="svc-name">Land Sub-Division</div>
+      <div class="svc-desc">Division of a single survey number into multiple plots with proper passbooks, FMBs, and registered sub-division sketches for legal transfer.</div>
+      <span class="svc-tag">LEGAL SUB-DIV</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">📐</div>
+      <div class="svc-name">Boundary Dispute Resolution</div>
+      <div class="svc-desc">Impartial, licensed survey to resolve encroachment and boundary disputes with detailed reports acceptable to courts and revenue officials.</div>
+      <span class="svc-tag">DISPUTE EXPERT</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">📄</div>
+      <div class="svc-name">FMB / Pahani Sketch</div>
+      <div class="svc-desc">Field Measurement Book sketches, Adangal, Pattadar Passbook correlation surveys, and revenue record verification for agricultural and urban plots.</div>
+      <span class="svc-tag">REVENUE RECORDS</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">🏘️</div>
+      <div class="svc-name">Layout Formation Survey</div>
+      <div class="svc-desc">Full residential/commercial layout surveying including road alignment, plot numbering, drainage marking, and submission to HMDA/DTCP for approval.</div>
+      <span class="svc-tag">LAYOUT DTCP</span>
+    </div>
+    <div class="service-card">
+      <div class="svc-icon">🌾</div>
+      <div class="svc-name">Agricultural Land Survey</div>
+      <div class="svc-desc">Survey of agricultural extents, orchard lands, ponds, and water bodies for land conversion, sale deeds, and government grant applications.</div>
+      <span class="svc-tag">AGRI &amp; INAM LANDS</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- TOOLS & INSTRUMENTS -->
+<div id="tools" style="background:var(--cream2);">
+<div class="section">
+  <div class="section-title">Instruments &amp; Tools Used</div>
+  <div class="section-line"></div>
+  <p class="section-subtitle">Professional-grade surveying equipment used for precise, reliable, and legally acceptable measurements.</p>
+  <div class="tools-grid">
+    <div class="tool-item"><span class="t-dot"></span>Total Station (Leica TS06)</div>
+    <div class="tool-item"><span class="t-dot"></span>DGPS Receiver</div>
+    <div class="tool-item"><span class="t-dot"></span>Auto Level (Wild NAK2)</div>
+    <div class="tool-item"><span class="t-dot"></span>Theodolite</div>
+    <div class="tool-item"><span class="t-dot"></span>Electronic Distance Meter</div>
+    <div class="tool-item"><span class="t-dot"></span>Chain &amp; Tape Survey</div>
+    <div class="tool-item"><span class="t-dot"></span>Prismatic Compass</div>
+    <div class="tool-item"><span class="t-dot"></span>Dumpy Level</div>
+    <div class="tool-item"><span class="t-dot"></span>AutoCAD (2D Drafting)</div>
+    <div class="tool-item"><span class="t-dot"></span>QGIS (Open Source GIS)</div>
+    <div class="tool-item"><span class="t-dot"></span>Google Earth Pro</div>
+    <div class="tool-item"><span class="t-dot"></span>Topo Survey Software</div>
+    <div class="tool-item"><span class="t-dot"></span>Drone (DJI Phantom 4)</div>
+    <div class="tool-item"><span class="t-dot"></span>Rangemaster Laser Disto</div>
+    <div class="tool-item"><span class="t-dot"></span>Staff &amp; Levelling Rod</div>
+    <div class="tool-item"><span class="t-dot"></span>BIM Reference Software</div>
+  </div>
+</div>
+</div>
+
+<!-- WORK PORTFOLIO -->
+<div id="work" style="background:var(--cream);">
+<div class="section">
+  <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:6px;">
+    <div>
+      <div class="section-title">My Work Portfolio</div>
+      <div class="section-line"></div>
+    </div>
+    <button class="upload-btn" style="margin-top:8px;" onclick="showModal('uploadModal')">+ Upload New Work</button>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="plot-mapping">Plot Mapping</button>
+    <button class="filter-btn" data-filter="construction">Construction</button>
+    <button class="filter-btn" data-filter="sub-division">Sub-Division</button>
+    <button class="filter-btn" data-filter="enjoyment">Enjoyment</button>
+    <button class="filter-btn" data-filter="boundary">Boundary</button>
+    <div class="search-box">
+      <input type="text" id="workSearch" placeholder="Search project…" oninput="filterWork()"/>
+    </div>
+  </div>
+
+  <div class="work-grid" id="workGrid"></div>
+  <div class="empty-state" id="workEmpty" style="display:none;">
+    <div class="es-icon">📁</div>
+    <p>No projects yet. Click "Upload New Work" to add your first project.</p>
+  </div>
+</div>
+</div>
+
+<!-- REVIEWS -->
+<div id="reviews" style="background:var(--cream2);">
+<div class="section">
+  <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:6px;">
+    <div>
+      <div class="section-title">Client Reviews</div>
+      <div class="section-line"></div>
+    </div>
+    <button class="add-review-btn" onclick="showModal('reviewModal')">+ Add Review</button>
+  </div>
+  <div class="reviews-grid" id="reviewsGrid"></div>
+  <div class="empty-state" id="reviewEmpty" style="display:none;">
+    <div class="es-icon">⭐</div>
+    <p>No reviews yet. Add the first review!</p>
+  </div>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="background:var(--navy);color:#fff;padding:60px 5%;">
+  <div style="max-width:600px;margin:0 auto;text-align:center;">
+    <div style="font-family:'Playfair Display',serif;font-size:1.7rem;margin-bottom:8px;color:var(--gold2);">Get In Touch</div>
+    <div style="width:40px;height:2px;background:var(--gold);margin:0 auto 24px;"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left;">
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(200,146,42,0.2);border-radius:12px;padding:20px;">
+        <div style="color:var(--gold2);font-size:0.75rem;font-weight:600;letter-spacing:0.08em;margin-bottom:8px;">OFFICE ADDRESS</div>
+        <div style="font-size:0.85rem;color:rgba(255,255,255,0.8);line-height:1.7;">Saloora<br>Telangana</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(200,146,42,0.2);border-radius:12px;padding:20px;">
+        <div style="color:var(--gold2);font-size:0.75rem;font-weight:600;letter-spacing:0.08em;margin-bottom:8px;">REACH ME</div>
+        <div style="font-size:0.85rem;color:rgba(255,255,255,0.8);line-height:1.8;">📞 8074843222<br>📧 buyyanshivaraj3@gmail.com</div>
+      </div>
+    </div>
+    <div style="margin-top:20px;background:rgba(255,255,255,0.06);border:1px solid rgba(200,146,42,0.2);border-radius:12px;padding:16px;font-size:0.82rem;color:rgba(255,255,255,0.65);line-height:1.7;">
+      🕐 Monday to Saturday: 8:00 AM – 7:00 PM &nbsp;|&nbsp; Sundays: By Appointment Only
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <strong>Buyyan Shivaraj</strong> · Government Licensed Land Surveyor · Lic No: NZB-062|2025<br>
+  <span style="font-size:0.74rem;opacity:0.6;margin-top:6px;display:block;">© 2025 All Rights Reserved · Saloora, Telangana</span>
+</footer>
+
+<!-- UPLOAD MODAL -->
+<div class="modal-overlay" id="uploadModal">
+  <div class="modal">
+    <div class="modal-title">Upload New Work</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Project Title *</label>
+        <input type="text" id="upTitle" placeholder="e.g. Saloora Open Plot Survey"/>
+      </div>
+      <div class="form-group">
+        <label>Work Category *</label>
+        <select id="upCategory">
+          <option value="plot-mapping">Open Plot Mapping</option>
+          <option value="construction">Construction Survey</option>
+          <option value="sub-division">Land Sub-Division</option>
+          <option value="enjoyment">Enjoyment Survey</option>
+          <option value="boundary">Boundary Survey</option>
+          <option value="layout">Layout Formation</option>
+          <option value="agricultural">Agricultural Survey</option>
+          <option value="fmb">FMB/Pahani</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Location</label>
+        <input type="text" id="upLocation" placeholder="e.g. Saloora, Telangana"/>
+      </div>
+      <div class="form-group">
+        <label>Survey Number</label>
+        <input type="text" id="upSurveyNo" placeholder="e.g. Sy.No 142/A"/>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Area (Sq.Yards / Acres)</label>
+        <input type="text" id="upArea" placeholder="e.g. 300 Sq.Yds"/>
+      </div>
+      <div class="form-group">
+        <label>Date of Survey</label>
+        <input type="date" id="upDate"/>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Client Name</label>
+      <input type="text" id="upClient" placeholder="Client name (optional)"/>
+    </div>
+    <div class="form-group">
+      <label>Description / Notes</label>
+      <textarea id="upDesc" placeholder="Brief description of the survey work done…"></textarea>
+    </div>
+    <div class="form-group">
+      <label>Attach Image or PDF</label>
+      <div class="upload-area" id="uploadDropZone" onclick="document.getElementById('fileInput').click()" ondragover="handleDrag(event,true)" ondragleave="handleDrag(event,false)" ondrop="handleDrop(event)">
+        <div class="upload-icon">📎</div>
+        <div class="upload-text" id="uploadDropText">Drag &amp; drop an image or PDF here, or click to browse</div>
+      </div>
+      <input type="file" id="fileInput" accept="image/*,.pdf" onchange="handleFile(this.files[0])"/>
+    </div>
+    <div style="display:flex;justify-content:flex-end;">
+      <button class="btn-cancel" onclick="closeModal('uploadModal')">Cancel</button>
+      <button class="btn-primary" style="width:auto;" onclick="saveWork()">Save Project</button>
+    </div>
+  </div>
+</div>
+
+<!-- REVIEW MODAL -->
+<div class="modal-overlay" id="reviewModal">
+  <div class="modal">
+    <div class="modal-title">Add Client Review</div>
+    <div class="form-group">
+      <label>Client Name *</label>
+      <input type="text" id="revName" placeholder="Full name"/>
+    </div>
+    <div class="form-group">
+      <label>Work Type</label>
+      <input type="text" id="revWork" placeholder="e.g. Open Plot Mapping, Saloora"/>
+    </div>
+    <div class="form-group">
+      <label>Rating *</label>
+      <select id="revRating">
+        <option value="5">⭐⭐⭐⭐⭐ — Excellent (5/5)</option>
+        <option value="4">⭐⭐⭐⭐ — Very Good (4/5)</option>
+        <option value="3">⭐⭐⭐ — Good (3/5)</option>
+        <option value="2">⭐⭐ — Fair (2/5)</option>
+        <option value="1">⭐ — Poor (1/5)</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Review *</label>
+      <textarea id="revText" rows="4" placeholder="Share your experience with the surveying work…"></textarea>
+    </div>
+    <div style="display:flex;justify-content:flex-end;">
+      <button class="btn-cancel" onclick="closeModal('reviewModal')">Cancel</button>
+      <button class="btn-primary" style="width:auto;" onclick="saveReview()">Submit Review</button>
+    </div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+  <img id="lightboxImg" src="" alt=""/>
+  <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+
+<!-- NOTIFICATION -->
+<div class="notif" id="notif"></div>
+
+<script>
+const STORAGE_KEY='surveyor_works_v2';
+const REVIEWS_KEY='surveyor_reviews_v2';
+let pendingFile=null;
+let pendingFileType=null;
+let pendingFileData=null;
+
+function getWorks(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');}catch{return[];}}
+function saveWorks(w){localStorage.setItem(STORAGE_KEY,JSON.stringify(w));}
+function getReviews(){try{return JSON.parse(localStorage.getItem(REVIEWS_KEY)||'[]');}catch{return[];}}
+function saveReviews(r){localStorage.setItem(REVIEWS_KEY,JSON.stringify(r));}
+
+function showModal(id){document.getElementById(id).classList.add('active');}
+function closeModal(id){document.getElementById(id).classList.remove('active');}
+
+document.querySelectorAll('.modal-overlay').forEach(m=>{
+  m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('active');});
+});
+
+function notify(msg){
+  const n=document.getElementById('notif');
+  n.textContent=msg;n.classList.add('show');
+  setTimeout(()=>n.classList.remove('show'),3000);
+}
+
+function handleDrag(e,over){
+  e.preventDefault();
+  document.getElementById('uploadDropZone').classList.toggle('drag-over',over);
+}
+function handleDrop(e){
+  e.preventDefault();
+  handleDrag(e,false);
+  if(e.dataTransfer.files[0])handleFile(e.dataTransfer.files[0]);
+}
+function handleFile(f){
+  if(!f)return;
+  pendingFile=f;
+  const r=new FileReader();
+  r.onload=ev=>{
+    pendingFileData=ev.target.result;
+    pendingFileType=f.type;
+    document.getElementById('uploadDropText').textContent='✓ '+f.name+' ('+Math.round(f.size/1024)+' KB)';
+  };
+  r.readAsDataURL(f);
+}
+
+function saveWork(){
+  const title=document.getElementById('upTitle').value.trim();
+  const category=document.getElementById('upCategory').value;
+  if(!title){notify('Please enter a project title.');return;}
+  const work={
+    id:Date.now(),title,category,
+    location:document.getElementById('upLocation').value.trim(),
+    surveyNo:document.getElementById('upSurveyNo').value.trim(),
+    area:document.getElementById('upArea').value.trim(),
+    date:document.getElementById('upDate').value||new Date().toISOString().split('T')[0],
+    client:document.getElementById('upClient').value.trim(),
+    desc:document.getElementById('upDesc').value.trim(),
+    fileData:pendingFileData||null,
+    fileType:pendingFileType||null,
+    fileName:pendingFile?pendingFile.name:null
+  };
+  const works=getWorks();
+  works.unshift(work);
+  saveWorks(works);
+  pendingFile=null;pendingFileData=null;pendingFileType=null;
+  document.getElementById('uploadDropText').textContent='Drag & drop an image or PDF here, or click to browse';
+  ['upTitle','upLocation','upSurveyNo','upArea','upDate','upClient','upDesc'].forEach(id=>document.getElementById(id).value='');
+  closeModal('uploadModal');
+  renderWork();
+  updateStats();
+  notify('✓ Project saved successfully!');
+}
+
+function saveReview(){
+  const name=document.getElementById('revName').value.trim();
+  const text=document.getElementById('revText').value.trim();
+  if(!name||!text){notify('Please fill in name and review.');return;}
+  const review={
+    id:Date.now(),name,
+    work:document.getElementById('revWork').value.trim(),
+    rating:parseInt(document.getElementById('revRating').value),
+    text,
+    date:new Date().toLocaleDateString('en-IN',{year:'numeric',month:'short'})
+  };
+  const reviews=getReviews();
+  reviews.unshift(review);
+  saveReviews(reviews);
+  ['revName','revWork','revText'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('revRating').value='5';
+  closeModal('reviewModal');
+  renderReviews();
+  updateStats();
+  notify('✓ Review added!');
+}
+
+const CAT_LABELS={
+  'plot-mapping':'Plot Mapping','construction':'Construction','sub-division':'Sub-Division',
+  'enjoyment':'Enjoyment','boundary':'Boundary','layout':'Layout','agricultural':'Agricultural','fmb':'FMB/Pahani'
+};
+
+function renderWork(filter='all',search=''){
+  const works=getWorks();
+  const filtered=works.filter(w=>{
+    const matchCat=filter==='all'||w.category===filter;
+    const matchSearch=!search||w.title.toLowerCase().includes(search.toLowerCase())||
+      (w.location||'').toLowerCase().includes(search.toLowerCase())||
+      (w.client||'').toLowerCase().includes(search.toLowerCase());
+    return matchCat&&matchSearch;
+  });
+  const grid=document.getElementById('workGrid');
+  const empty=document.getElementById('workEmpty');
+  if(filtered.length===0){grid.innerHTML='';empty.style.display='block';return;}
+  empty.style.display='none';
+  grid.innerHTML=filtered.map(w=>{
+    const isPDF=w.fileType&&w.fileType==='application/pdf';
+    const hasImg=w.fileData&&!isPDF;
+    const thumb=hasImg
+      ?`<img src="${w.fileData}" alt="${w.title}" style="width:100%;height:100%;object-fit:cover;"/>`
+      :isPDF?`<div class="no-img">📄</div>`:`<div class="no-img">📐</div>`;
+    return `<div class="work-card">
+      <div class="work-thumb">
+        ${thumb}
+        <span class="work-type-badge">${CAT_LABELS[w.category]||w.category}</span>
+        ${isPDF?'<span class="work-pdf-badge">PDF</span>':''}
+      </div>
+      <div class="work-body">
+        <div class="work-title">${w.title}</div>
+        <div class="work-meta">
+          ${w.location?`<span>📍 ${w.location}</span>`:''}
+          ${w.surveyNo?`<span>🔖 ${w.surveyNo}</span>`:''}
+          ${w.area?`<span>📏 ${w.area}</span>`:''}
+          ${w.date?`<span>📅 ${w.date}</span>`:''}
+          ${w.client?`<span>👤 ${w.client}</span>`:''}
+        </div>
+        ${w.desc?`<div class="work-desc">${w.desc}</div>`:''}
+        <div class="work-actions">
+          ${w.fileData?`<button class="btn-sm btn-view" onclick="viewFile(${w.id})">View</button>`:''}
+          <button class="btn-sm btn-del" onclick="deleteWork(${w.id})">Delete</button>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function viewFile(id){
+  const work=getWorks().find(w=>w.id===id);
+  if(!work||!work.fileData)return;
+  if(work.fileType==='application/pdf'){
+    const win=window.open();
+    win.document.write(`<iframe src="${work.fileData}" style="width:100%;height:100vh;border:none;"></iframe>`);
+  } else {
+    document.getElementById('lightboxImg').src=work.fileData;
+    document.getElementById('lightboxCaption').textContent=work.title+(work.location?' · '+work.location:'');
+    document.getElementById('lightbox').classList.add('active');
+  }
+}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('active');}
+
+function deleteWork(id){
+  if(!confirm('Delete this project?'))return;
+  const works=getWorks().filter(w=>w.id!==id);
+  saveWorks(works);
+  renderWork(document.querySelector('.filter-btn.active')?.dataset?.filter||'all',document.getElementById('workSearch').value);
+  updateStats();
+  notify('Project deleted.');
+}
+
+
+function filterWork(){
+  const f=document.querySelector('.filter-btn.active')?.dataset?.filter||'all';
+  renderWork(f,document.getElementById('workSearch').value);
+}
+
+document.getElementById('filterBar').addEventListener('click',e=>{
+  if(e.target.classList.contains('filter-btn')){
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    e.target.classList.add('active');
+    filterWork();
+  }
+});
+
+function renderReviews(){
+  const reviews=getReviews();
+  const grid=document.getElementById('reviewsGrid');
+  const empty=document.getElementById('reviewEmpty');
+  if(reviews.length===0){grid.innerHTML='';empty.style.display='block';return;}
+  empty.style.display='none';
+  grid.innerHTML=reviews.map(r=>{
+    const stars='★'.repeat(r.rating)+'☆'.repeat(5-r.rating);
+    const initials=r.name.split(' ').map(x=>x[0]).join('').slice(0,2).toUpperCase();
+    return `<div class="review-card">
+      <div class="review-stars">${stars}</div>
+      <div class="review-text">"${r.text}"</div>
+      <div class="review-author">
+        <div class="rev-avatar">${initials}</div>
+        <div><div class="rev-name">${r.name}</div><div class="rev-work">${r.work||''} ${r.date?'· '+r.date:''}</div></div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function updateStats(){
+  const works=getWorks();
+  const reviews=getReviews();
+  document.getElementById('statProjects').textContent=works.length;
+  document.getElementById('statReviews').textContent=reviews.length;
+  if(reviews.length>0){
+    const avg=(reviews.reduce((s,r)=>s+r.rating,0)/reviews.length).toFixed(1);
+    document.getElementById('statRating').textContent=avg+' ★';
+  } else {
+    document.getElementById('statRating').textContent='—';
+  }
+}
+
+renderWork();
+renderReviews();
+updateStats();
+</script>
+</body>
+</html>
